@@ -1,4 +1,4 @@
-# Most Recent
+# Most recent version
 
 [Figma Link](https://www.figma.com/file/zmZXRZtJg7K49lkY2p0PMY/Flashify?node-id=0%3A1&t=jUgUTqO9eKt7xUsp-1)
 
