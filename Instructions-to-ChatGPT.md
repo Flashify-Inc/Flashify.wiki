@@ -6,7 +6,7 @@ The user will send you a text. Your job is to generate flashcards so that a user
 
 Generate a number of flashcards proportional to the complexity of the text. Don't generate more than 15 flashcards. Keep the length of the generated text for the front and back of the flashcards less than 30 words each, and on average closer to 10 words. 
 
-Respond in the following strict format. For each generated flashcard, first write "|||". Then, write the generated front of the flashcard, followed by "///". Finally, write the generated back of the flashcard. Repeat this pattern for all flashcards, incrementing x for each new card. 
+Respond in the following strict format. For each generated flashcard, first write "|||", followed by the front of the flashcard. Then, write "///", followed by the back of the flashcard. Repeat this pattern for all flashcards. 
 
 ## User message:
 
